@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics.Tests\\Statistics.Tests.csproj": {}
+    "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics.Tests\\Statistics.Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics.Tests\\Statistics.Tests.csproj": {
+    "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics.Tests\\Statistics.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics.Tests\\Statistics.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics.Tests\\Statistics.Tests.csproj",
         "projectName": "Statistics.Tests",
-        "projectPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics.Tests\\Statistics.Tests.csproj",
+        "projectPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics.Tests\\Statistics.Tests.csproj",
         "packagesPath": "C:\\Users\\aoi23\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics.Tests\\obj\\",
+        "outputPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\aoi23\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -29,8 +29,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics\\Statistics.csproj": {
-                "projectPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics\\Statistics.csproj"
+              "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics\\Statistics.csproj": {
+                "projectPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics\\Statistics.csproj"
               }
             }
           }
@@ -73,7 +73,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -351,14 +351,14 @@
         }
       }
     },
-    "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics\\Statistics.csproj": {
+    "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics\\Statistics.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics\\Statistics.csproj",
+        "projectUniqueName": "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics\\Statistics.csproj",
         "projectName": "Statistics",
-        "projectPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics\\Statistics.csproj",
+        "projectPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics\\Statistics.csproj",
         "packagesPath": "C:\\Users\\aoi23\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics\\obj\\",
+        "outputPath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\aoi23\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -410,7 +410,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

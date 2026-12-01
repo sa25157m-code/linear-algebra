@@ -24,13 +24,31 @@ namespace LinearAlgebra
             return sum;
         }
 
+        // 行列とベクトルの積を計算するヘルパーメソッド
+        private static double[] MultiplyMatrixVector(double[,] A, double[] v)
+        {
+            int rows = A.GetLength(0);
+            int cols = A.GetLength(1);
+            double[] result = new double[rows];
+            for (int i = 0; i < rows; i++)
+            {
+                double sum = 0.0;
+                for (int j = 0; j < cols; j++)
+                {
+                    sum += A[i, j] * v[j];
+                }
+                result[i] = sum;
+            }
+            return result;
+        }
+
         public static LinearSystemResults Solve(double[,] A, double[] b, double[] x0, LinearSystemParameters param)
         {
             int n = b.Length;
             double[] x = (double[])x0.Clone();
 
             // r = Ax - b
-            double[] Ax = Matrix.Multiply(A, x);
+            double[] Ax = MultiplyMatrixVector(A, x);
             double[] r = new double[n];
             for (int i = 0; i < n; i++)
             {
@@ -52,7 +70,7 @@ namespace LinearAlgebra
                     break;
                 }
 
-                double[] Ap = Matrix.Multiply(A, p);
+                double[] Ap = MultiplyMatrixVector(A, p);
                 double pAp = InnerProduct(p, Ap);
                 double alpha = rNormSq / pAp;
 

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "tTrUBCOagog=",
+  "dgSpecHash": "hqsTmNaFhrc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\tutorial\\Statistics.Tests\\Statistics.Tests.csproj",
+  "projectFilePath": "C:\\Users\\aoi23\\OneDrive\\Desktop\\2026-assignment-AAA25149\\Statistics.Tests\\Statistics.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\aoi23\\.nuget\\packages\\microsoft.applicationinsights\\2.23.0\\microsoft.applicationinsights.2.23.0.nupkg.sha512",
     "C:\\Users\\aoi23\\.nuget\\packages\\microsoft.codecoverage\\18.0.1\\microsoft.codecoverage.18.0.1.nupkg.sha512",
