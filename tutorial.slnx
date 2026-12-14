@@ -2,6 +2,8 @@
   <Project Path="ConsoleOptExercise/ConsoleOptExercise.csproj" />
   <Project Path="LinearAlgebra.Tests/LinearAlgebra.Tests.csproj" />
   <Project Path="LinearAlgebra/LinearAlgebra.csproj" />
+  <Project Path="MachineLearning.Tests/MachineLearning.Tests.csproj" />
+  <Project Path="MachineLearning/MachineLearning.csproj" />
   <Project Path="Statistics.Tests/Statistics.Tests.csproj" />
   <Project Path="Statistics/Statistics.csproj" />
 </Solution>
